@@ -6,9 +6,9 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License"/></a>
 </div>
 
-> One Claude Code marketplace, all four plugins.
+> One Claude Code marketplace, all five plugins.
 
-`guardrail` is a thin marketplace repo — it holds no plugin code of its own. It just lists four plugins that already live in their own repos, so you can add one marketplace instead of four:
+`guardrail` is a thin marketplace repo — it holds no plugin code of its own. It just lists five plugins that already live in their own repos, so you can add one marketplace instead of five:
 
 | Plugin | What it does | Repo |
 |---|---|---|
@@ -18,7 +18,7 @@
 | **e2e-rail** | Change-aware Playwright E2E — runs only the specs a change can reach and widens to a full run whenever unsure, records every run against a code fingerprint so a stale green is never reused, shadow-compares selections with full runs before you trust them, and shards by measured durations. After a code change the agent runs that flow on its own (autopilot skill and hooks). The plugin puts the CLI on PATH, so one person needs nothing in the repo (`e2e-rail init --personal`); a team or CI pins it: `pnpm add -D github:sh5623/e2e-rail#v0.4.4` | [sh5623/e2e-rail](https://github.com/sh5623/e2e-rail) |
 | **showpiece** | Design skill for web screens — asks about the project, studies real sites, draws two or three working HTML concepts, builds only the one you pick, and checks it in a real browser at 1440, 768 and 390 px with a reviewer who did not build it; a review without a browser is never called a pass. The browser checks need Node 20+ and Playwright with Chromium | [sh5623/showpiece](https://github.com/sh5623/showpiece) |
 
-Each plugin keeps its own version, release history, and README in its own repo — `guardrail` only points to them. Installing directly from any of `sh5623/fe-rail`, `sh5623/self-improvement`, `sh5623/parallel-worktree`, or `sh5623/e2e-rail` still works if you only need one.
+Each plugin keeps its own version, release history, and README in its own repo — `guardrail` only points to them. Installing directly from any of `sh5623/fe-rail`, `sh5623/self-improvement`, `sh5623/parallel-worktree`, `sh5623/e2e-rail`, or `sh5623/showpiece` still works if you only need one.
 
 ## Install
 
@@ -30,6 +30,7 @@ claude
 /plugin install self-improvement@guardrail
 /plugin install parallel-worktree@guardrail
 /plugin install e2e-rail@guardrail
+/plugin install showpiece@guardrail
 /reload-plugins
 ```
 

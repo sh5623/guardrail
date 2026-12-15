@@ -1,7 +1,7 @@
 {
   "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
   "name": "guardrail",
-  "description": "Seungho's Claude Code plugin marketplace — fe-rail (frontend spec→build→review→PR harness), self-improvement (evidence-gated convention repair loop), parallel-worktree (parallel subagents in isolated worktrees), and e2e-rail (change-aware Playwright E2E with a verification ledger).",
+  "description": "Seungho's Claude Code plugin marketplace — fe-rail (frontend spec→build→review→PR harness), self-improvement (evidence-gated convention repair loop), parallel-worktree (parallel subagents in isolated worktrees), e2e-rail (change-aware Playwright E2E with a verification ledger), and showpiece (web UI/UX design skill: pick one of two or three drawn concepts before anything is built, then review it in a real browser).",
   "owner": {
     "name": "Seungho",
     "email": "seungho5623@gmail.com"
